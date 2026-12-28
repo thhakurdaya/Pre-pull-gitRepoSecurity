@@ -1,0 +1,38 @@
+[project]
+name = "git-safe-pull"
+version = "1.0.0"
+description = "Pre-pull security scanner for git repositories"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "GravityOfAI"}]
+keywords = [
+    "git", "security", "scanner", "repository", "safe-pull",
+    "malware", "crawler", "code-injection",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Version Control",
+]
+
+[project.scripts]
+git-safe-pull = "git_safe_pull.cli:main"
+
+[project.dependencies]
+dependencies = [
+    "loguru >= 0.7",
+    "pyyaml >= 6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest >= 8.0",
+    "ruff >= 0.8",
+    "mypy >= 1.12",
+]
